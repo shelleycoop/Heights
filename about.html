@@ -1,0 +1,18 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div id="site-header"></div>
+        <p>This is a blog to stay updated on the latest developments in AI and technology.</p>
+        <p>Stay tuned for more updates and insights!</p>
+    <body>
+    <script>
+    fetch('header.html')
+      .then(response => response.text())
+      .then(data => {
+        document.getElementById('site-header').innerHTML = data;
+      });
+  </script>
+
+<html>

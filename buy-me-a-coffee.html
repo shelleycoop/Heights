@@ -1,0 +1,21 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div id="site-header"></div>
+        <h2>Support My Work</h2>
+        <p>Buy Me a Coffee so that I can continue creating content for you!</p>
+        <!-- Works best on mobile devices -->
+        <a href="upi://pay?sanjeevk9335-2@oksbi&Sanjeev&am=500.00&cu=INR&tn=Order123">
+            Pay ₹500 with UPI App
+        </a>
+        <script>
+            fetch('header.html')
+                .then(response => response.text())
+            .then(data => {
+        document.getElementById('site-header').innerHTML = data;
+      });
+        </script>
+    </body>
+</html>
