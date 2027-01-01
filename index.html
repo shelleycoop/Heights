@@ -30,7 +30,7 @@
     </section>
     <section>
       <div>
-        <h4>What led to the sudden rise in Machine Intelligence and where it will go eventually? <h4>
+        <h4>What led to the sudden rise in Machine Intelligence and where it will go eventually? </h4>
             <p>
               The sudden rise in Machine Intelligence can be attributed to several factors, including advancements in
               deep
@@ -96,6 +96,27 @@
       .then(data => {
         document.getElementById('site-header').innerHTML = data;
       });
+    
+      // Configure your UPI details
+    const upiId = "sanjeevk9335-2@oksbi";      // Required: Payee VPA
+    const payeeName = "Sanjeev Kumar";        // Required: Payee Name
+    const amount = "100.00";              // Optional: Leave empty "" for user-entered amount
+    const note = "Order Payment";         // Optional: Transaction note
+
+    // Construct the standard NPCI UPI URI
+    let upiUrl = `upi://pay?pa=${encodeURIComponent(upiId)}&pn=${encodeURIComponent(payeeName)}&cu=INR`;
+    if (amount) upiUrl += `&am=${encodeURIComponent(amount)}`;
+    if (note) upiUrl += `&tn=${encodeURIComponent(note)}`;
+
+    // Set the href for the clickable link
+    document.getElementById("upi-link").href = upiUrl;
+
+    // Generate the QR code
+    new QRCode(document.getElementById("qrcode"), {
+      text: upiUrl,
+      width: 200,
+      height: 200
+    });
   </script>
 
   <body>
