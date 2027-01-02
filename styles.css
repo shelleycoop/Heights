@@ -95,11 +95,11 @@ section{
   /* 2. Box Styling */
   border: 2px solid #cccccc;       /* Creates the visible box outline */
   border-radius: 8px;              /* Rounds the corners (optional) */
-  padding: 20px;                   /* Adds breathing room inside the box */
-  background-color: #202867;       /* Gives the box a subtle background */
+  padding: 40px;                   /* Adds breathing room inside the box */
+  background-color: rebeccapurple;       /* Gives the box a subtle background */
   
   /* 3. Box Sizing & Alignment (Optional) */
-  max-width: 100vh;               /* Prevents the box from getting too wide */
+  max-width: 800px;               /* Prevents the box from getting too wide */
   margin: 0 auto;                  /* Centers the box on the page */
 
   /* 4. Responsive Adjustments */
